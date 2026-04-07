@@ -1,0 +1,28 @@
+<div style="display:flex; align-items:center; gap:16px; margin:10px 0 22px 0;">
+
+  <div>
+    <div style="font-size:18px; font-weight:700; color:#1f2937; margin-bottom:6px;">
+      Welcome 👋
+    </div>
+
+    <div style="font-size:14px; color:#4b5563; line-height:1.6; max-width:720px;">
+    An analytics‑driven platform that centralizes employee data, analyzes departmental performance,
+    and delivers actionable insights through interactive dashboards and comprehensive report
+    </div>
+
+    <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+      <a class="t-Button t-Button--hot t-Button--iconLeft"
+         href="f?p=&APP_ID.:2:&SESSION.">
+        <span class="t-Icon fa fa-chart-bar" aria-hidden="true"></span>
+        Dashboard
+      </a>
+
+      <a class="t-Button t-Button--iconLeft"
+         href="f?p=&APP_ID.:3:&SESSION.">
+        <span class="t-Icon fa fa-table" aria-hidden="true"></span>
+        Employee Reports
+      </a>
+    </div>
+  </div>
+
+</div>

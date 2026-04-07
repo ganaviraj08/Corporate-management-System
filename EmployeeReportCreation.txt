@@ -1,0 +1,15 @@
+--Sql query for building interactive report
+SELECT
+e.empno,
+e.ename,
+e.job,
+d.dname AS department_name,
+e.sal,
+NVL(e.comm,0) AS commission,
+s.grade AS salary_grade,
+e.hiredate
+FROM emp e
+JOIN dept d ON e.deptno = d.deptno
+LEFT JOIN salgrade s
+ON e.sal BETWEEN s.losal AND s.hisal
+ORDER BY e.empno;
